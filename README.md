@@ -1,4 +1,4 @@
-# Video & Subtitle Sync Tool (2023)
+# Archive project
 
 High school project written from scratch in 2023 without AI. The code is a bit messy, so it is kept here as an archive.
 
